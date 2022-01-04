@@ -1,0 +1,29 @@
+# Java/Maven
+target/
+*.jar
+*.war
+*.ear
+*.class
+
+# Node/React
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+*.project
+*.classpath
+*.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.*
+!.env.example
